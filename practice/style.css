@@ -1,0 +1,223 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; }
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.container { max-width: 1100px; margin: auto; padding: 0 1rem; }
+.header-inner { display: flex; align-items: center; height: 64px; }
+
+.brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #111;
+}
+
+/* Nav */
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  margin-left: auto;
+  align-items: center;
+}
+.main-nav li { position: relative; }
+.main-nav a {
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+  color: #333;
+  display: block;
+}
+.main-nav a:hover { background: #f2f2f2; }
+.main-nav li.cta a {
+  background: #0066ff;
+  color: #fff;
+  border-radius: 4px;
+}
+.main-nav a.active { font-weight: bold; }
+
+/* Dropdown */
+.has-dropdown:hover .dropdown { display: block; }
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  min-width: 180px;
+}
+.dropdown li a { padding: 0.6rem 1rem; }
+.dropdown li a:hover { background: #eee; }
+
+/* Hamburger */
+.nav-toggle {
+  display: none;
+  margin-left: auto;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.hamburger {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #111;
+  position: relative;
+}
+.hamburger::before,
+.hamburger::after {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 2px;
+  background: #111;
+  left: 0;
+}
+.hamburger::before { top: -6px; }
+.hamburger::after { top: 6px; }
+
+/* Mobile */
+@media (max-width: 768px) {
+  .main-nav {
+    display: none;
+    width: 100%;
+    background: #fff;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    border-top: 1px solid #ddd;
+  }
+  .main-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .main-nav li { width: 100%; }
+  .main-nav a { width: 100%; }
+  .nav-toggle { display: block; }
+  .main-nav.show { display: block; }
+}
+
+body {
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: goldenrod;
+    text-align: center;
+    background-color: rgb(2, 2, 21);
+    background-size: 10px 30px;
+    padding: 50px 70px;
+    font-size: 35px;
+}
+    /* Card container */
+.card {
+  width: 300px;
+  border: 5px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 45px auto;   /* center the card horizontally */
+  background-color: #fff;
+  overflow: hidden;
+  height: 450px;
+}
+
+/* Image inside the card */
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;   /* ensures image stays centered */
+}
+
+/* Title text */
+.card h2 {
+  font-size: 20px;
+  margin: 15px 0 5px;
+  color: #333;
+}
+
+/* Description text */
+.card p {
+  font-size: 14px;
+  color: #666;
+  padding: 0 15px 15px;
+  display: flex;
+  flex-direction: row;
+}
+
+.cards{
+     display: flex;
+  flex-direction: row;
+}
+.card-left {
+    width: 300px;
+    border: 5px solid #ccc;
+    border-radius: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    background-color: #fff;
+    overflow: auto;
+    margin-left: 50;
+    margin-right: auto;
+}
+card p {
+  font-size: 14px;
+  color: #666;
+  padding: 0 15px 15px;
+  display: flex;
+  flex-direction: row;
+}
+/* Title text */
+.card h2 {
+  font-size: 20px;
+  margin: 15px 0 5px;
+  color: #333;
+}
+card {
+  width: 300px;
+  border: 5px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 50px auto;   /* center the card horizontally */
+  background-color: #fff;
+  overflow: hidden;
+}
+
+/* Image inside the card */
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;   /* ensures image stays centered */
+}
+
+/* Title text */
+.card h2 {
+  font-size: 20px;
+  margin: 15px 0 5px;
+  color: #333;
+}
+
+/* Description text */
+.card p {
+  font-size: 14px;
+  color: #666;
+  padding: 0 15px 15px;
+  display: flex;
+  flex-direction: row;
+}
+
+
+
+
+
